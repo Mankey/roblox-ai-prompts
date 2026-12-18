@@ -1,0 +1,7 @@
+Use the Roblox AI Prompts skill. I want a super in-depth prompt for my Roblox game.
+
+System I want: [egg hatching / pet inventory / trading / shop GUI / codes / daily rewards / rebirth / full simulator]
+Tool I will paste it into: [Claude / ChatGPT / Codex / Gemini / Roblox Build]
+My game: [new baseplate or existing game, currency name, theme]
+
+Interview me for missing decisions with defaults offered. Then generate the prompt with server authority, data schema, remotes contract, UI spec, animation styles, sound spec, edge cases, build order, and a test checklist. Never invent asset IDs or odds. If I picked Roblox Build, give one short first prompt plus a numbered follow-up queue instead of a mega spec.
